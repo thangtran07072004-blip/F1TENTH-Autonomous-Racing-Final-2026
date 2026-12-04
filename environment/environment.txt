@@ -1,0 +1,25 @@
+===== OS =====
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+===== PYTHON =====
+Python 3.10.12
+===== ROS =====
+humble
+===== F1TENTH GYM =====
+origin	https://github.com/f1tenth/f1tenth_gym (fetch)
+origin	https://github.com/f1tenth/f1tenth_gym (push)
+4fdb9c7e6fb7c701290f4dc18377d07c1681724f
+===== F1TENTH ROS REPOSITORY =====
+origin	https://github.com/widegonz/F1Tenth-Repository.git (fetch)
+origin	https://github.com/widegonz/F1Tenth-Repository.git (push)
+7e79e592232571e2a340287e7e2a8f22a0812927

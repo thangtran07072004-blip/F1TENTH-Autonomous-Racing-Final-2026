@@ -1,0 +1,110 @@
+{
+  "status": "COMPLETED",
+  "reason": "All four completed ten laps and stopped",
+  "timing": "simulation seconds; each vehicle full loop from its own initial position",
+  "reference_length_m": 342.687200527787,
+  "target_laps": 10,
+  "elapsed_sim_s": 1439.9099999988355,
+  "all_10_laps_time_s": 1439.2572798972105,
+  "all_stopped_time_s": 1439.9099999988355,
+  "collisions": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "vehicles": {
+    "ego_racecar": {
+      "laps_completed": 10,
+      "target_laps": 10,
+      "current_lap_duration_s": 0.0,
+      "last_lap_duration_s": 150.13392167683196,
+      "fastest_lap_s": 128.49738076599579,
+      "total_10_laps_time_s": 1410.3839905160535,
+      "finished": true,
+      "max_speed_mps": 8.94558283179711,
+      "distance_m": 3424.4058070680403,
+      "lap_durations_s": [
+        157.06757120647958,
+        133.79842398411418,
+        138.7012284732731,
+        142.22814832683292,
+        143.51906429509643,
+        135.2094719394081,
+        141.8766467576712,
+        139.3521330903502,
+        128.49738076599579,
+        150.13392167683196
+      ]
+    },
+    "robot1": {
+      "laps_completed": 10,
+      "target_laps": 10,
+      "current_lap_duration_s": 0.0,
+      "last_lap_duration_s": 139.75457995414058,
+      "fastest_lap_s": 130.36682867986872,
+      "total_10_laps_time_s": 1439.2572798972105,
+      "finished": true,
+      "max_speed_mps": 9.141866015621758,
+      "distance_m": 3424.5186966867404,
+      "lap_durations_s": [
+        183.0338574387175,
+        144.72462624143375,
+        141.10571851276978,
+        135.90798363497373,
+        133.67489760819012,
+        143.44469593219026,
+        130.36682867986872,
+        139.42312284702518,
+        147.82096904790092,
+        139.75457995414058
+      ]
+    },
+    "robot2": {
+      "laps_completed": 10,
+      "target_laps": 10,
+      "current_lap_duration_s": 0.0,
+      "last_lap_duration_s": 139.27433912268293,
+      "fastest_lap_s": 129.98768358194332,
+      "total_10_laps_time_s": 1432.914220540558,
+      "finished": true,
+      "max_speed_mps": 9.05659198414084,
+      "distance_m": 3423.9404910898593,
+      "lap_durations_s": [
+        176.32363931727483,
+        147.69342840679136,
+        138.40710058668282,
+        137.0162603114851,
+        129.98768358194332,
+        140.34741224523123,
+        138.4961049475569,
+        137.84410836954396,
+        147.52414365136565,
+        139.27433912268293
+      ]
+    },
+    "robot3": {
+      "laps_completed": 10,
+      "target_laps": 10,
+      "current_lap_duration_s": 0.0,
+      "last_lap_duration_s": 140.14680717656574,
+      "fastest_lap_s": 131.21686257263525,
+      "total_10_laps_time_s": 1419.9448653402685,
+      "finished": true,
+      "max_speed_mps": 9.048110705390163,
+      "distance_m": 3425.300493502162,
+      "lap_durations_s": [
+        172.98904270391066,
+        133.88978467486103,
+        131.21686257263525,
+        143.91968331321345,
+        142.1497946087876,
+        143.27211071895078,
+        134.93331349120012,
+        141.76400903959575,
+        135.6634570405481,
+        140.14680717656574
+      ]
+    }
+  }
+}
