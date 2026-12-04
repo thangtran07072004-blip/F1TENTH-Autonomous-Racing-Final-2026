@@ -1,4 +1,4 @@
-# Part 2 — Four-vehicle race
+# Four-vehicle race
 
 Complete [installation](00-installation.md). Stop any previous single-agent or race nodes. Allow at least 10 GiB of free disk space for recording (the recorded experiment used 8.1 GiB). Launch in the order below, in separate terminals. Wait for the bridge/map and recorder before starting controllers.
 

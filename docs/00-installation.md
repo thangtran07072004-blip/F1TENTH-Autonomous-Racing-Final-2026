@@ -1,5 +1,7 @@
 # Installation and environment
 
+These instructions prepare the final four-vehicle F1TENTH racing project.
+
 Tested experiment: Ubuntu 22.04.5 LTS, ROS 2 Humble, Python 3.10.12. See the environment snapshot. The instructions below reconstruct the layout used in the experiment; a fresh install has not been executed. Use a separate test machine/account to avoid overwriting existing workspaces. The source paths in the final bridge are intentionally unchanged.
 
 ## 1. Prerequisites
@@ -41,9 +43,6 @@ Copy the supplied workspace trees into a fresh home directory, preserving the ex
 ```bash
 cp -a F1Tenth-Repository ~/F1Tenth-Repository
 cp -a autodrive_ws ~/autodrive_ws
-# Update only the single-agent configuration's machine-specific home path.
-sed -i "s|/home/admin2/F1Tenth-Repository|$HOME/F1Tenth-Repository|g" \
-  ~/F1Tenth-Repository/src/f1tenth_gym_ros/config/sim.yaml
 source /opt/ros/humble/setup.bash
 export ROS_DOMAIN_ID=50
 export ROS_LOCALHOST_ONLY=1
@@ -65,4 +64,4 @@ sha256sum ~/autodrive_ws/src/gap_follow_gym/src/gap_follow_node.cpp
 grep -aFq 'V687_SPEED |' ~/autodrive_ws/install/gap_follow_gym/lib/gap_follow_gym/gap_follow_node
 ```
 
-Continue with [multi-agent racing](02-multi-agent.md).
+Continue with [multi-agent racing](01-multi-agent.md).

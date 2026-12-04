@@ -21,16 +21,12 @@ setup(
     zip_safe=True,
     maintainer='Billy Zheng',
     maintainer_email='billyzheng.bz@gmail.com',
-    description='Bridge for using f1tenth_gym in ROS2',
+    description='ROS 2 support package for the F1TENTH Gym simulation',
     license='MIT',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
             'gym_bridge = f1tenth_gym_ros.gym_bridge:main',
-            'follow_gap = f1tenth_gym_ros.follow_gap:main',
-            'follow_gap_trajectory = f1tenth_gym_ros.follow_gap_trajectory:main',
-            'follow_gap_overtake = f1tenth_gym_ros.follow_gap_overtake:main',
-            'follow_gap_obstacles = f1tenth_gym_ros.follow_gap_obstacles:main',
         ],
     },
 )
