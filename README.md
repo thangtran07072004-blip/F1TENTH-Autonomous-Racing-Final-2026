@@ -8,8 +8,8 @@ This project uses ROS 2 Humble, F1TENTH Gym and RViz to study LiDAR-based autono
 
 ## Demonstration and recorded data
 
-- Full demonstration video: **link to be added**
-- ROS 2 bag (8.1 GiB, SQLite3): **link to be added**
+- Full demonstration video: **shareable video URL to be added** (the simulation recording was supplied separately as a chat attachment; upload it to the shared Drive folder to make it accessible to repository visitors).
+- ROS 2 bag (8.1 GiB, SQLite3): [Google Drive folder](https://drive.google.com/drive/folders/1rGAQszbrvfZV3udryOy14hw0FC--ftSo?hl=ko).
 - Experimental results: **Results/lap_results.csv**, **Results/race_summary.json**
 - Performance charts: **Results/lap_times.png**, **Results/finish_times.png**
 
@@ -91,7 +91,7 @@ Times are simulation seconds. Each vehicle has its own starting position. These 
 
 ## ROS bag recording and replay
 
-The recorded bag contains 5,091,244 messages over 1391.759 seconds of recording. Its metadata reports LiDAR, odometry, drive commands, applied commands, map, transforms, per-vehicle lap metrics and race summary. Recording time and simulation time are different. The bag is distributed separately; add its shared download link above when available.
+The recorded bag contains 5,091,244 messages over 1391.759 seconds of recording. Its metadata reports LiDAR, odometry, drive commands, applied commands, map, transforms, per-vehicle lap metrics and race summary. Recording time and simulation time are different. The ROS bag is distributed in this [Google Drive folder](https://drive.google.com/drive/folders/1rGAQszbrvfZV3udryOy14hw0FC--ftSo?hl=ko).
 
 ```bash
 source /opt/ros/humble/setup.bash
