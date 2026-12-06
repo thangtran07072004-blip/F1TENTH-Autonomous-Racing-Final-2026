@@ -1,6 +1,6 @@
 # Four-vehicle race
 
-Complete [installation](00-installation.md). Stop any previous single-agent or race nodes. Allow at least 10 GiB of free disk space for recording (the recorded experiment used 8.1 GiB). Launch in the order below, in separate terminals. Wait for the bridge/map and recorder before starting controllers.
+Complete [installation](00-installation.md). Stop any previous single-agent or race nodes. Allow at least 20 GiB of free disk space if recording video and packaging the bag (the verified experiment bag used 8.7 GiB). Launch in the order below, in separate terminals. Wait for the bridge/map and recorder before starting controllers.
 
 ## Terminal 1 — bridge and reset
 
@@ -64,7 +64,9 @@ cd ~/F1Tenth-Repository
 source ~/autodrive_ws/install/setup.bash
 export V68_MAX_SPEED=15.0
 export EXE="$HOME/autodrive_ws/install/gap_follow_gym/lib/gap_follow_gym/gap_follow_node"
-test -x "$EXE" && grep -aFq 'V687_SPEED |' "$EXE" && python3 -u multi_agent/run_role_controllers.py
+test -x "$EXE" && grep -aFq 'V687_SPEED |' "$EXE" && \
+  ! grep -aEq 'V691_SPEED|V692_PROFILE|V692_LINE' "$EXE" && \
+  python3 -u multi_agent/run_role_controllers.py
 ```
 
 Once all four cars finish ten laps, the bridge brakes all vehicles and reports COMPLETED after the stop check. Stop the recorder with Ctrl+C, then inspect the saved results. Stop the other nodes before replay. Restarting the bridge resets the original formation; use a new run directory for every trial.
