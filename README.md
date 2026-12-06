@@ -8,7 +8,7 @@ This project uses ROS 2 Humble, F1TENTH Gym and RViz to study LiDAR-based autono
 
 ## Demonstration and recorded data
 
-- Full demonstration video: [MP4 recording](https://drive.google.com/file/d/1x4WsY3rzWu5QWFvhKAT99GVmMwYsHkPV/view?usp=sharing)
+- Latest demonstration video: [MP4 recording (Google Drive)](https://drive.google.com/file/d/1ewsK5mgdpsKPXW2aQ88I_8_oorF8TLN2/view?usp=sharing). This is the subsequent demonstration recording supplied by the project author; the verified ROS bag and numerical results below refer to `run_video_20261207_005923`.
 - ROS 2 bag (8.7 GiB, SQLite3): [Google Drive folder](https://drive.google.com/drive/folders/1VlCc5xrVU04Nt7c2qIeTD5u3aQDuhVqZ?usp=sharing).
 - Experimental results: **Results/lap_results.csv**, **Results/race_summary.json**
 - Performance charts: **Results/lap_times.svg**, **Results/finish_times.svg**
@@ -118,7 +118,7 @@ Use ROS domain 50 and localhost-only communication for the São Paulo Gym simula
 
 ## Attribution and limitations
 
-The F1TENTH Gym and ROS bridge contain upstream MIT license notices; retain these notices and document the upstream repositories and revisions in the submitted report. This controller is designed and tested in simulation, not for deployment on a physical vehicle. Map association, gap selection and convoy progress use heuristics. The recorded experiment demonstrates collision-free completion for this run only. Public access to the supplied Drive links and full bag replay have not been independently verified.
+The F1TENTH Gym and ROS bridge contain upstream MIT license notices; retain these notices and document the upstream repositories and revisions in the submitted report. This controller is designed and tested in simulation, not for deployment on a physical vehicle. Map association, gap selection and convoy progress use heuristics. The recorded experiment demonstrates collision-free completion for this run only. Public access to the supplied Drive links, the contents of the latest demonstration video, and full bag replay have not been independently verified.
 
 ### Upstream revisions
 
