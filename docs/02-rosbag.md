@@ -1,6 +1,6 @@
 # ROS bag recording and replay
 
-Use Terminal 3 in the multi-agent tutorial to record all available topics before starting the controllers. Stop it with Ctrl+C after the dashboard reports race completion and all vehicles have stopped. The experiment bag used SQLite3 and reported 8.1 GiB, 5,091,244 messages and 1391.759 seconds of recording. The bag is distributed in the [Google Drive folder](https://drive.google.com/drive/folders/1rGAQszbrvfZV3udryOy14hw0FC--ftSo?hl=ko); the same folder is linked from the root README.
+Use Terminal 3 in the multi-agent tutorial to record all available topics before starting the controllers. Stop it with Ctrl+C after the dashboard reports race completion and all vehicles have stopped. The experiment bag used SQLite3 and reported 8.7 GiB, 5,622,699 messages and 1492.851 seconds of recording. The bag is distributed in the [Google Drive folder](https://drive.google.com/drive/folders/1VlCc5xrVU04Nt7c2qIeTD5u3aQDuhVqZ?usp=sharing); the same folder is linked from the root README.
 
 ```bash
 source /opt/ros/humble/setup.bash
@@ -13,7 +13,7 @@ ros2 bag info "$RUN/f1tenth_run_01"
 cat "$RUN/race_summary.json"
 ```
 
-For a downloaded bag, extract its entire directory (metadata.yaml and all db3 files) and set BAG to that directory. Stop the simulator, controllers, live map server and robot-state publishers before replay. Launch RViz by itself using the supplied configuration. In a separate terminal, source ROS and export the same domain settings, then play the bag.
+Download `F1TENTH_Final_ROSBag.tar` and extract with `tar -xf F1TENTH_Final_ROSBag.tar`. For a downloaded bag, extract its entire directory (metadata.yaml and all db3 files) and set BAG to that directory. Stop the simulator, controllers, live map server and robot-state publishers before replay. Launch RViz by itself using the supplied configuration. In a separate terminal, source ROS and export the same domain settings, then play the bag.
 
 ```bash
 source /opt/ros/humble/setup.bash
