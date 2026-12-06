@@ -61,7 +61,9 @@ If rosdep is uninitialized, initialize it and run rosdep update first. Resolve a
 ```bash
 sha256sum ~/autodrive_ws/src/gap_follow_gym/src/gap_follow_node.cpp
 # expected: 1bab374c937a5a7248ccb6cc9c36d6b1d64a370b5e875d4dd7ef4a4cb02ee8f1
-grep -aFq 'V687_SPEED |' ~/autodrive_ws/install/gap_follow_gym/lib/gap_follow_gym/gap_follow_node
+EXE="$HOME/autodrive_ws/install/gap_follow_gym/lib/gap_follow_gym/gap_follow_node"
+grep -aFq 'V687_SPEED |' "$EXE" && ! grep -aEq 'V691_SPEED|V692_PROFILE|V692_LINE' "$EXE" && echo 'V6.8.7 verified'
+# If verification fails, clean-build from the verified source in a new build/install directory.
 ```
 
 Continue with [multi-agent racing](01-multi-agent.md).
