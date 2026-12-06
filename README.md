@@ -8,10 +8,10 @@ This project uses ROS 2 Humble, F1TENTH Gym and RViz to study LiDAR-based autono
 
 ## Demonstration and recorded data
 
-- Full demonstration video: **shareable video URL to be added** (the simulation recording was supplied separately as a chat attachment; upload it to the shared Drive folder to make it accessible to repository visitors).
-- ROS 2 bag (8.1 GiB, SQLite3): [Google Drive folder](https://drive.google.com/drive/folders/1rGAQszbrvfZV3udryOy14hw0FC--ftSo?hl=ko).
+- Full demonstration video: [MP4 recording](https://drive.google.com/file/d/1x4WsY3rzWu5QWFvhKAT99GVmMwYsHkPV/view?usp=sharing)
+- ROS 2 bag (8.7 GiB, SQLite3): [Google Drive folder](https://drive.google.com/drive/folders/1VlCc5xrVU04Nt7c2qIeTD5u3aQDuhVqZ?usp=sharing).
 - Experimental results: **Results/lap_results.csv**, **Results/race_summary.json**
-- Performance charts: **Results/lap_times.png**, **Results/finish_times.png**
+- Performance charts: **Results/lap_times.svg**, **Results/finish_times.svg**
 
 ## Repository contents
 
@@ -51,7 +51,7 @@ The V6.8.7 speed envelope accounts for effective curvature and available braking
 - Stopping distance: `v * reaction_time + v^2 / (2 * braking_deceleration) + reserve`.
 - Speed increases require fresh sensor data, a checked padded footprint corridor and a static-map association check.
 
-Only Ego has active overtaking enabled. The three opponent vehicles do not overtake Ego. Their initial speed caps are released after Ego has travelled at least 20 m and its estimated lead is at least 5 m. After Ego has passed both Red and Blue, overtaking is paused for 12 simulation seconds after the parameter change is acknowledged, then re-enabled. A longitudinal convoy governor encourages the three opponents to follow one another; this is a heuristic rather than a formal no-overtaking guarantee.
+Only Ego has active overtaking enabled. The three opponents have active overtaking disabled; physical passing is not formally prevented. Their initial speed caps are released after Ego has travelled at least 20 m and its estimated lead is at least 5 m. After Ego has passed both Red and Blue, overtaking is paused for 12 simulation seconds after the parameter change is acknowledged, then re-enabled. A longitudinal convoy governor encourages the three opponents to follow one another; this is a heuristic rather than a formal no-overtaking guarantee.
 
 | Configuration | Value |
 |---|---:|
@@ -69,29 +69,31 @@ The benchmark projects each vehicle's position onto a closed centerline and accu
 
 ## Final experimental results
 
+Recorded run: `run_video_20261207_005923` (local machine run identifier). All four controller nodes logged `V687_SPEED` in `/rosout` (11,376 messages total); no `V691_SPEED`, `V692_PROFILE` or `V692_LINE` markers were found. The CSV and JSON in this repository were reconstructed from the supplied full race-summary output; the original files and bag archive are linked above.
+
 Times are simulation seconds. Each vehicle has its own starting position. These results describe one recorded experiment, not a statistical reliability guarantee.
 
 | Finish order | Vehicle | Laps | Fastest lap (s) | Average lap (s) | Total 10 laps (s) | Peak longitudinal speed (m/s) | Collisions |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | Ego (green) | 10 | 128.497 | 141.038 | 1410.384 | 8.946 | 0 |
-| 2 | Orange | 10 | 131.217 | 141.994 | 1419.945 | 9.048 | 0 |
-| 3 | Blue | 10 | 129.988 | 143.291 | 1432.914 | 9.057 | 0 |
-| 4 | Red | 10 | 130.367 | 143.926 | 1439.257 | 9.142 | 0 |
+| 1 | Ego (green) | 10 | 128.372 | 136.469 | 1364.693 | 8.659 | 0 |
+| 2 | Orange | 10 | 131.632 | 139.723 | 1397.226 | 8.593 | 0 |
+| 3 | Blue | 10 | 127.973 | 141.514 | 1415.143 | 8.809 | 0 |
+| 4 | Red | 10 | 129.460 | 142.137 | 1421.366 | 8.231 | 0 |
 
 - **Total laps:** 40/40
 - **Reported collisions:** 0
-- **All vehicles completed:** 1439.257 simulation seconds
-- **All vehicles stopped:** 1439.910 simulation seconds
-- **Final braking interval:** 0.653 simulation seconds
+- **All vehicles completed:** 1421.366 simulation seconds
+- **All vehicles stopped:** 1422.320 simulation seconds
+- **Final braking interval:** 0.954 simulation seconds
 - **Reference track length:** 342.687 m
 
-![Lap times](Results/lap_times.png)
+![Lap times](Results/lap_times.svg)
 
-![Finish times](Results/finish_times.png)
+![Finish times](Results/finish_times.svg)
 
 ## ROS bag recording and replay
 
-The recorded bag contains 5,091,244 messages over 1391.759 seconds of recording. Its metadata reports LiDAR, odometry, drive commands, applied commands, map, transforms, per-vehicle lap metrics and race summary. Recording time and simulation time are different. The ROS bag is distributed in this [Google Drive folder](https://drive.google.com/drive/folders/1rGAQszbrvfZV3udryOy14hw0FC--ftSo?hl=ko).
+The recorded bag contains 5,622,699 messages over 1492.851 seconds of recording. Its metadata reports LiDAR, odometry, drive commands, applied commands, map, transforms, per-vehicle lap metrics and race summary. Recording time and simulation time are different. The ROS bag is distributed in this [Google Drive folder](https://drive.google.com/drive/folders/1VlCc5xrVU04Nt7c2qIeTD5u3aQDuhVqZ?usp=sharing).
 
 ```bash
 source /opt/ros/humble/setup.bash
@@ -116,7 +118,7 @@ Use ROS domain 50 and localhost-only communication for the São Paulo Gym simula
 
 ## Attribution and limitations
 
-The F1TENTH Gym and ROS bridge contain upstream MIT license notices; retain these notices and document the upstream repositories and revisions in the submitted report. This controller is designed and tested in simulation, not for deployment on a physical vehicle. Map association, gap selection and convoy progress use heuristics. The recorded experiment demonstrates collision-free completion for this run only.
+The F1TENTH Gym and ROS bridge contain upstream MIT license notices; retain these notices and document the upstream repositories and revisions in the submitted report. This controller is designed and tested in simulation, not for deployment on a physical vehicle. Map association, gap selection and convoy progress use heuristics. The recorded experiment demonstrates collision-free completion for this run only. Public access to the supplied Drive links and full bag replay have not been independently verified.
 
 ### Upstream revisions
 
