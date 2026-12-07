@@ -25,6 +25,10 @@ This project uses ROS 2 Humble, F1TENTH Gym and RViz to study LiDAR-based autono
 | **docs/** | Installation, race operation, ROS bag recording and replay instructions |
 | **environment/** | Experiment environment snapshot |
 
+## Explanation of project updates
+
+See [Final project updates and technical explanations](docs/03-project-updates.md) for the motivation, implementation, source-code references, equations and experimental evidence for the V6.8.7 and V7.0 improvements.
+
 ## System architecture
 
 ```mermaid
