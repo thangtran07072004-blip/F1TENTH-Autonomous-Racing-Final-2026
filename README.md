@@ -8,7 +8,7 @@ This project uses ROS 2 Humble, F1TENTH Gym and RViz to study LiDAR-based autono
 
 ## Demonstration and recorded data
 
-- Latest demonstration video: [MP4 recording (Google Drive)](https://drive.google.com/file/d/1ewsK5mgdpsKPXW2aQ88I_8_oorF8TLN2/view?usp=sharing). This is the subsequent demonstration recording supplied by the project author; the verified ROS bag and numerical results below refer to `run_video_20261207_005923`.
+- Latest demonstration video: [Download MP4 directly from GitHub Releases](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026/releases/download/f1tenth_finalproject/f1tenth.sao.paulo.final.project.mp4) (489.66 MB) | [Release page](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026/releases/tag/f1tenth_finalproject) | [Google Drive mirror](https://drive.google.com/file/d/1ewsK5mgdpsKPXW2aQ88I_8_oorF8TLN2/view?usp=sharing). This is the subsequent demonstration recording supplied by the project author; the verified ROS bag and numerical results below refer to `run_video_20261207_005923`.
 - ROS 2 bag (8.7 GiB, SQLite3): [Google Drive folder](https://drive.google.com/drive/folders/1VlCc5xrVU04Nt7c2qIeTD5u3aQDuhVqZ?usp=sharing).
 - Experimental results: **Results/lap_results.csv**, **Results/race_summary.json**
 - Performance charts: **Results/lap_times.svg**, **Results/finish_times.svg**
