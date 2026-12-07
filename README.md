@@ -6,10 +6,20 @@ This project uses ROS 2 Humble, F1TENTH Gym and RViz to study LiDAR-based autono
 
 > Experiment environment: Ubuntu 22.04.5 LTS, ROS 2 Humble and Python 3.10.12. A clean installation on a separate computer has not yet been independently verified.
 
+## Submission checklist
+
+| Required deliverable | Location |
+|---|---|
+| Repository | [Final project repository](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026) (public) |
+| Video | [MP4 download](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026/releases/download/f1tenth_finalproject/f1tenth.sao.paulo.final.project.mp4) |
+| Source code | [C++ controller](autodrive_ws/src/gap_follow_gym/) and [Python multi-agent system](F1Tenth-Repository/multi_agent/) |
+| Explanation of updates | [Technical explanations](docs/03-project-updates.md) |
+| ROS bag files | [Release assets](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026/releases/tag/f1tenth_finalproject) and [reconstruction / replay guide](docs/02-rosbag.md) |
+
 ## Demonstration and recorded data
 
 - Latest demonstration video: [Download MP4 directly from GitHub Releases](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026/releases/download/f1tenth_finalproject/f1tenth.sao.paulo.final.project.mp4) (489.66 MB) | [Release page](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026/releases/tag/f1tenth_finalproject) | [Google Drive mirror](https://drive.google.com/file/d/1ewsK5mgdpsKPXW2aQ88I_8_oorF8TLN2/view?usp=sharing). This is the subsequent demonstration recording supplied by the project author; the verified ROS bag and numerical results below refer to `run_video_20261207_005923`.
-- ROS 2 bag (8.7 GiB, SQLite3): [Google Drive folder](https://drive.google.com/drive/folders/1VlCc5xrVU04Nt7c2qIeTD5u3aQDuhVqZ?usp=sharing).
+- ROS 2 bag (8.7 GiB, SQLite3): [Download all five archive parts and checksums from GitHub Releases](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026/releases/tag/f1tenth_finalproject) | [Download, verify, reconstruct and replay instructions](docs/02-rosbag.md) | [Google Drive mirror](https://drive.google.com/drive/folders/1VlCc5xrVU04Nt7c2qIeTD5u3aQDuhVqZ?usp=sharing).
 - Experimental results: **Results/lap_results.csv**, **Results/race_summary.json**
 - Performance charts: **Results/lap_times.svg**, **Results/finish_times.svg**
 
@@ -22,7 +32,7 @@ This project uses ROS 2 Humble, F1TENTH Gym and RViz to study LiDAR-based autono
 | **autodrive_ws/src/gap_follow_gym/** | Final V6.8.7 reactive C++ controller |
 | **f1tenth_gym/** | Patched F1TENTH Gym dynamics source used by the final simulation |
 | **Results/** | Final race summary, lap results and charts |
-| **docs/** | Installation, race operation, ROS bag recording and replay instructions |
+| **docs/** | Installation, race operation, project update explanations, ROS bag download and replay instructions |
 | **environment/** | Experiment environment snapshot |
 
 ## Explanation of project updates
@@ -97,7 +107,7 @@ Times are simulation seconds. Each vehicle has its own starting position. These 
 
 ## ROS bag recording and replay
 
-The recorded bag contains 5,622,699 messages over 1492.851 seconds of recording. Its metadata reports LiDAR, odometry, drive commands, applied commands, map, transforms, per-vehicle lap metrics and race summary. Recording time and simulation time are different. The ROS bag is distributed in this [Google Drive folder](https://drive.google.com/drive/folders/1VlCc5xrVU04Nt7c2qIeTD5u3aQDuhVqZ?usp=sharing).
+The recorded bag contains 5,622,699 messages over 1492.851 seconds of recording. Its metadata reports LiDAR, odometry, drive commands, applied commands, map, transforms, per-vehicle lap metrics and race summary. Recording time and simulation time are different. The complete ROS bag archive is distributed in five parts with SHA256 checksums via [GitHub Releases](https://github.com/thangtran07072004-blip/F1TENTH-Autonomous-Racing-Final-2026/releases/tag/f1tenth_finalproject). Follow the [download and reconstruction guide](docs/02-rosbag.md) before replay. All release assets were confirmed uploaded; a full remote download and offline replay have not been independently tested.
 
 ```bash
 source /opt/ros/humble/setup.bash
